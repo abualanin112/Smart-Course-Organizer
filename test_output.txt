@@ -1,0 +1,90 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-8.4.2, pluggy-1.6.0
+rootdir: D:\shams arab\Smart Course Organizer
+plugins: anyio-4.11.0, langsmith-0.4.47, asyncio-1.3.0, django-4.11.1, mock-3.15.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collected 6 items
+
+tests\test_drop_target_resolution.py EEEEEE                              [100%]
+
+=================================== ERRORS ====================================
+________________ ERROR at setup of test_boundary_fix_indented _________________
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 51
+  def test_boundary_fix_indented(tree_setup):
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 20
+  @pytest.fixture
+  def tree_setup(qtbot):
+E       fixture 'qtbot' not found
+>       available fixtures: _class_scoped_runner, _dj_autoclear_mailbox, _django_clear_site_cache, _django_db_helper, _django_db_marker, _django_set_urlconf, _django_setup_unittest, _fail_for_invalid_template_variable, _function_scoped_runner, _live_server_helper, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, _template_string_if_invalid_marker, admin_client, admin_user, anyio_backend, anyio_backend_name, anyio_backend_options, async_client, async_rf, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, class_mocker, client, db, django_assert_max_num_queries, django_assert_num_queries, django_capture_on_commit_callbacks, django_db_blocker, django_db_createdb, django_db_keepdb, django_db_modify_db_settings, django_db_modify_db_settings_parallel_suffix, django_db_modify_db_settings_tox_suffix, django_db_modify_db_settings_xdist_suffix, django_db_reset_sequences, django_db_serialized_rollback, django_db_setup, django_db_use_migrations, django_mail_dnsname, django_mail_patch_dns, django_test_environment, django_user_model, django_username_field, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, live_server, mailoutbox, mocker, module_mocker, monkeypatch, package_mocker, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, rf, session_mocker, settings, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, transactional_db, tree_setup, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:20
+_______________ ERROR at setup of test_root_behavior_preserved ________________
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 109
+  def test_root_behavior_preserved(tree_setup):
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 20
+  @pytest.fixture
+  def tree_setup(qtbot):
+E       fixture 'qtbot' not found
+>       available fixtures: _class_scoped_runner, _dj_autoclear_mailbox, _django_clear_site_cache, _django_db_helper, _django_db_marker, _django_set_urlconf, _django_setup_unittest, _fail_for_invalid_template_variable, _function_scoped_runner, _live_server_helper, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, _template_string_if_invalid_marker, admin_client, admin_user, anyio_backend, anyio_backend_name, anyio_backend_options, async_client, async_rf, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, class_mocker, client, db, django_assert_max_num_queries, django_assert_num_queries, django_capture_on_commit_callbacks, django_db_blocker, django_db_createdb, django_db_keepdb, django_db_modify_db_settings, django_db_modify_db_settings_parallel_suffix, django_db_modify_db_settings_tox_suffix, django_db_modify_db_settings_xdist_suffix, django_db_reset_sequences, django_db_serialized_rollback, django_db_setup, django_db_use_migrations, django_mail_dnsname, django_mail_patch_dns, django_test_environment, django_user_model, django_username_field, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, live_server, mailoutbox, mocker, module_mocker, monkeypatch, package_mocker, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, rf, session_mocker, settings, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, transactional_db, tree_setup, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:20
+____________________ ERROR at setup of test_normal_append _____________________
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 129
+  def test_normal_append(tree_setup):
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 20
+  @pytest.fixture
+  def tree_setup(qtbot):
+E       fixture 'qtbot' not found
+>       available fixtures: _class_scoped_runner, _dj_autoclear_mailbox, _django_clear_site_cache, _django_db_helper, _django_db_marker, _django_set_urlconf, _django_setup_unittest, _fail_for_invalid_template_variable, _function_scoped_runner, _live_server_helper, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, _template_string_if_invalid_marker, admin_client, admin_user, anyio_backend, anyio_backend_name, anyio_backend_options, async_client, async_rf, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, class_mocker, client, db, django_assert_max_num_queries, django_assert_num_queries, django_capture_on_commit_callbacks, django_db_blocker, django_db_createdb, django_db_keepdb, django_db_modify_db_settings, django_db_modify_db_settings_parallel_suffix, django_db_modify_db_settings_tox_suffix, django_db_modify_db_settings_xdist_suffix, django_db_reset_sequences, django_db_serialized_rollback, django_db_setup, django_db_use_migrations, django_mail_dnsname, django_mail_patch_dns, django_test_environment, django_user_model, django_username_field, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, live_server, mailoutbox, mocker, module_mocker, monkeypatch, package_mocker, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, rf, session_mocker, settings, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, transactional_db, tree_setup, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:20
+_______________ ERROR at setup of test_cross_folder_move_logic ________________
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 145
+  def test_cross_folder_move_logic(tree_setup):
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 20
+  @pytest.fixture
+  def tree_setup(qtbot):
+E       fixture 'qtbot' not found
+>       available fixtures: _class_scoped_runner, _dj_autoclear_mailbox, _django_clear_site_cache, _django_db_helper, _django_db_marker, _django_set_urlconf, _django_setup_unittest, _fail_for_invalid_template_variable, _function_scoped_runner, _live_server_helper, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, _template_string_if_invalid_marker, admin_client, admin_user, anyio_backend, anyio_backend_name, anyio_backend_options, async_client, async_rf, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, class_mocker, client, db, django_assert_max_num_queries, django_assert_num_queries, django_capture_on_commit_callbacks, django_db_blocker, django_db_createdb, django_db_keepdb, django_db_modify_db_settings, django_db_modify_db_settings_parallel_suffix, django_db_modify_db_settings_tox_suffix, django_db_modify_db_settings_xdist_suffix, django_db_reset_sequences, django_db_serialized_rollback, django_db_setup, django_db_use_migrations, django_mail_dnsname, django_mail_patch_dns, django_test_environment, django_user_model, django_username_field, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, live_server, mailoutbox, mocker, module_mocker, monkeypatch, package_mocker, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, rf, session_mocker, settings, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, transactional_db, tree_setup, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:20
+______________ ERROR at setup of test_collapsed_folder_boundary _______________
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 163
+  def test_collapsed_folder_boundary(tree_setup, qtbot):
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 20
+  @pytest.fixture
+  def tree_setup(qtbot):
+E       fixture 'qtbot' not found
+>       available fixtures: _class_scoped_runner, _dj_autoclear_mailbox, _django_clear_site_cache, _django_db_helper, _django_db_marker, _django_set_urlconf, _django_setup_unittest, _fail_for_invalid_template_variable, _function_scoped_runner, _live_server_helper, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, _template_string_if_invalid_marker, admin_client, admin_user, anyio_backend, anyio_backend_name, anyio_backend_options, async_client, async_rf, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, class_mocker, client, db, django_assert_max_num_queries, django_assert_num_queries, django_capture_on_commit_callbacks, django_db_blocker, django_db_createdb, django_db_keepdb, django_db_modify_db_settings, django_db_modify_db_settings_parallel_suffix, django_db_modify_db_settings_tox_suffix, django_db_modify_db_settings_xdist_suffix, django_db_reset_sequences, django_db_serialized_rollback, django_db_setup, django_db_use_migrations, django_mail_dnsname, django_mail_patch_dns, django_test_environment, django_user_model, django_username_field, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, live_server, mailoutbox, mocker, module_mocker, monkeypatch, package_mocker, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, rf, session_mocker, settings, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, transactional_db, tree_setup, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:20
+________________ ERROR at setup of test_indentation_threshold _________________
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 202
+  def test_indentation_threshold(tree_setup):
+file D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py, line 20
+  @pytest.fixture
+  def tree_setup(qtbot):
+E       fixture 'qtbot' not found
+>       available fixtures: _class_scoped_runner, _dj_autoclear_mailbox, _django_clear_site_cache, _django_db_helper, _django_db_marker, _django_set_urlconf, _django_setup_unittest, _fail_for_invalid_template_variable, _function_scoped_runner, _live_server_helper, _module_scoped_runner, _package_scoped_runner, _session_scoped_runner, _template_string_if_invalid_marker, admin_client, admin_user, anyio_backend, anyio_backend_name, anyio_backend_options, async_client, async_rf, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, class_mocker, client, db, django_assert_max_num_queries, django_assert_num_queries, django_capture_on_commit_callbacks, django_db_blocker, django_db_createdb, django_db_keepdb, django_db_modify_db_settings, django_db_modify_db_settings_parallel_suffix, django_db_modify_db_settings_tox_suffix, django_db_modify_db_settings_xdist_suffix, django_db_reset_sequences, django_db_serialized_rollback, django_db_setup, django_db_use_migrations, django_mail_dnsname, django_mail_patch_dns, django_test_environment, django_user_model, django_username_field, doctest_namespace, event_loop_policy, free_tcp_port, free_tcp_port_factory, free_udp_port, free_udp_port_factory, live_server, mailoutbox, mocker, module_mocker, monkeypatch, package_mocker, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, rf, session_mocker, settings, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory, transactional_db, tree_setup, unused_tcp_port, unused_tcp_port_factory, unused_udp_port, unused_udp_port_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:20
+============================== warnings summary ===============================
+tests\test_drop_target_resolution.py:9
+  D:\shams arab\Smart Course Organizer\tests\test_drop_target_resolution.py:9: PytestCollectionWarning: cannot collect test class 'TestableTreeView' because it has a __init__ constructor (from: tests/test_drop_target_resolution.py)
+    class TestableTreeView(EnhancedTreeView):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+ERROR tests/test_drop_target_resolution.py::test_boundary_fix_indented
+ERROR tests/test_drop_target_resolution.py::test_root_behavior_preserved
+ERROR tests/test_drop_target_resolution.py::test_normal_append
+ERROR tests/test_drop_target_resolution.py::test_cross_folder_move_logic
+ERROR tests/test_drop_target_resolution.py::test_collapsed_folder_boundary
+ERROR tests/test_drop_target_resolution.py::test_indentation_threshold
+======================== 1 warning, 6 errors in 0.16s =========================

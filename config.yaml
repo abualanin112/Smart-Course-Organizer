@@ -1,0 +1,23 @@
+cleaning:
+  junk_patterns:
+    - "^\\[.*?\\]"
+    - "1080p|720p|480p"
+    - "www\\..*?\\.com"
+    - "\\(.*?\\)"
+  replace_spaces: true
+  space_replacement: "_"
+  remove_duplicate_separators: true
+  trim_whitespace: true
+
+naming:
+  default_template: "{chapter:02d}_{lesson:02d}_{title}"
+  templates:
+    - "{chapter:02d}_{lesson:02d}_{title}"
+    - "{path_index_chain}_{title}"
+    - "{lesson}_{title}"
+    - "{title}"
+
+app:
+  theme: "dark"
+  log_level: "INFO"
+  auto_save_session: true

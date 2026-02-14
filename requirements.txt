@@ -1,0 +1,6 @@
+PySide6>=6.6.1
+natsort>=8.4.0
+pydantic>=2.5.3
+PyYAML>=6.0.1
+pytest>=7.0.0
+pyinstaller>=6.0.0

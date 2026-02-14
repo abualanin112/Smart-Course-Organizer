@@ -1,0 +1,130 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.12, pytest-9.0.2, pluggy-1.6.0
+rootdir: D:\shams arab\Smart Course Organizer
+collected 3 items
+
+tests\test_full.py 
+Testing on: C:\Users\hp\AppData\Local\Temp\pytest-of-hp\pytest-82\test_full_workflow0\CourseRoot
+Undo failed: [WinError 3] The system cannot find the path specified: 'C:\\Users\\hp\\AppData\\Local\\Temp\\pytest-of-hp\\pytest-82\\test_full_workflow0\\CourseRoot\\00_02_Chapter_2_-_Advanced\\02_01_Lesson_1.mp4' -> 'C:\\Users\\hp\\AppData\\Local\\Temp\\pytest-of-hp\\pytest-82\\test_full_workflow0\\CourseRoot\\Chapter 2 - Advanced\\Lesson 1.mp4'
+FF.
+
+================================== FAILURES ===================================
+_____________________________ test_full_workflow ______________________________
+
+test_dir = WindowsPath('C:/Users/hp/AppData/Local/Temp/pytest-of-hp/pytest-82/test_full_workflow0/CourseRoot')
+clean_db = 'C:\\Users\\hp\\AppData\\Local\\Temp\\pytest-of-hp\\pytest-82\\test_full_workflow0\\test_history.db'
+config_manager = <infra.config.ConfigManager object at 0x0000025AFBD641A0>
+
+    def test_full_workflow(test_dir, clean_db, config_manager):
+        fs = FileSystemAdapter()
+        storage = StorageAdapter(clean_db)
+        cleaner = NameCleaner(config_manager)
+        conflict_detector = ConflictDetector()
+        scanner = CourseScanner(fs)
+        planner = RenamePlanner(config_manager, cleaner, conflict_detector)
+        executor = RenameExecutor(fs, storage)
+        undo_manager = UndoManager(storage, fs)
+        session_manager = SessionManager(str(test_dir / "session.json"))
+    
+        print(f"\nTesting on: {test_dir}")
+    
+        # 1. Scan
+        root_node = scanner.scan(str(test_dir))
+        assert root_node.name == "CourseRoot"
+        assert len(root_node.children) == 2 # Chapter 1, Chapter 2
+    
+        # Verify Sorting (Natural Sort)
+        ch1 = root_node.children[0]
+        ch2 = root_node.children[1]
+        assert ch1.name == "Chapter 1"
+        assert ch2.name == "Chapter 2 - Advanced"
+    
+        # 2. Plan
+        plan = planner.create_plan(root_node)
+    
+        # Analyze Plan Items
+        # Expected changes:
+        # "Chapter 1" -> "01_Chapter_1" (if folder renaming is enabled? default planner logic implies it)
+        # Actually, planner logic uses `_generate_name`.
+        # Let's see what `_generate_name` produces for folders.
+        # If folder logic is same, it uses indices.
+    
+        # Note: `RenamePlanner._traverse` iterates children.
+        # It assigns index.
+        # Chapter 1 is index 1 of Root (index 0 implies Root?)
+        # Root has no parent indices.
+        # So `parent_indices` for Chapter 1 is []. `index` is 1.
+        # `path_index_chain` = "1"
+        # `chapter` = 0 (default fallback)
+    
+        # Template: "{chapter:02d}_{lesson:02d}_{title}"
+        # Context for Chapter 1: chapter=0, lesson=1, title="Chapter_1"
+        # Result: "00_01_Chapter_1"
+    
+        # Is this desired? Maybe.
+        # The default template seems geared towards Lessons.
+        # But for now, let's just verify it generates *something* consistent or check for Lesson renames.
+    
+        # Check Lesson "Intro.mp4" in Chapter 1
+        # Parent (Chapter 1) indices: [1]
+        # Lesson index: 1 (it's the first child? No, "Project Files.zip" comes after? or before?)
+        # "[1080p] Intro.mp4" vs "Project Files.zip" -> I comes before P.
+        # So Intro is index 1.
+    
+        # Context: chapter=1, lesson=1, title="Intro" (junk cleaned)
+        # Result: "01_01_Intro.mp4"
+    
+        intro_item = next((i for i in plan.items if "Intro.mp4" in i.original_name), None)
+        assert intro_item is not None
+        # Project Files starts with P, [1080p] starts with [. P < [ in ASCII?
+        # Actually P (80) < [ (91). So Project Files is 1, Intro is 2.
+        assert intro_item.new_name == "01_02_Intro.mp4"
+        assert intro_item.status == RenameStatus.OK
+    
+        # 3. Session Save/Load
+        session_manager.save_session(root_node)
+        assert (test_dir / "session.json").exists()
+    
+        loaded_node = session_manager.load_session()
+        assert loaded_node is not None
+        assert loaded_node.name == root_node.name
+        assert len(loaded_node.children) == len(root_node.children)
+    
+        # 4. Execute
+        success = executor.execute_plan(plan)
+        assert success
+    
+        # Verify File System
+        # Intro is index 2, so 01_02_Intro.mp4
+        # Folder Chapter 1 is index 1, so 00_01_Chapter_1
+    
+        # We need to construct the expected path based on how planner renames folders.
+        # Root is index 0. Chapter 1 is index 1 of Root.
+        # Planner uses separate index counters for folders and lessons.
+    
+        assert os.path.exists(intro_item.new_path)
+        assert not os.path.exists(intro_item.original_path)
+    
+        # 5. Undo
+        undo_success = undo_manager.undo_last_operation()
+>       assert undo_success
+E       assert False
+
+tests\test_full.py:153: AssertionError
+___________________________ test_conflict_detection ___________________________
+
+test_dir = WindowsPath('C:/Users/hp/AppData/Local/Temp/pytest-of-hp/pytest-82/test_conflict_detection0/CourseRoot')
+
+    def test_conflict_detection(test_dir):
+        conflict_detector = ConflictDetector()
+    
+        # Create two items mapping to same path
+>       item1 = RenameItem("id1", "A.mp4", "Target.mp4", "src/A.mp4", "out/Target.mp4")
+                ^^^^^^^^^^
+E       NameError: name 'RenameItem' is not defined
+
+tests\test_full.py:163: NameError
+=========================== short test summary info ===========================
+FAILED tests/test_full.py::test_full_workflow - assert False
+FAILED tests/test_full.py::test_conflict_detection - NameError: name 'RenameI...
+========================= 2 failed, 1 passed in 0.32s =========================

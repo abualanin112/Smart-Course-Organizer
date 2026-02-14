@@ -1,0 +1,1255 @@
+{
+  "id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+  "name": "Udemy - Advanced CSS and Sass Flexbox Grid Animations and More",
+  "parent_id": null,
+  "type": "folder",
+  "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More",
+  "display_title": "Udemy - Advanced CSS and Sass Flexbox Grid Animations and More",
+  "children": [
+    {
+      "id": "adf6b0a3-3fe5-44ff-9abe-83dbc568056c",
+      "name": "01_1-Welcome-Welcome-Welcome",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\01_1-Welcome-Welcome-Welcome",
+      "display_title": "01_1-Welcome-Welcome-Welcome",
+      "children": [
+        {
+          "id": "2ce97e61-ebf8-4a0f-81bf-54883762e95a",
+          "name": "01_01_Welcome-to-the-Most-Advanced-CSS-Course-Ever.mp4",
+          "parent_id": "adf6b0a3-3fe5-44ff-9abe-83dbc568056c",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\01_1-Welcome-Welcome-Welcome\\01_01_Welcome-to-the-Most-Advanced-CSS-Course-Ever.mp4",
+          "display_title": "01_01_Welcome-to-the-Most-Advanced-CSS-Course-Ever.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "9ddac5cc-70a6-4d41-b185-c265e9326028",
+          "name": "01_02_READ-BEFORE-YOU-START.html",
+          "parent_id": "adf6b0a3-3fe5-44ff-9abe-83dbc568056c",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\01_1-Welcome-Welcome-Welcome\\01_02_READ-BEFORE-YOU-START.html",
+          "display_title": "01_02_READ-BEFORE-YOU-START.html",
+          "extension": ".html"
+        },
+        {
+          "id": "c1ef2b8a-20dc-4588-ad02-feea8154cedf",
+          "name": "01_03_Setting-up-Our-Tools.mp4",
+          "parent_id": "adf6b0a3-3fe5-44ff-9abe-83dbc568056c",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\01_1-Welcome-Welcome-Welcome\\01_03_Setting-up-Our-Tools.mp4",
+          "display_title": "01_03_Setting-up-Our-Tools.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+      "name": "02_2-Natours-Project-Setup-and-First-Steps-Part-1",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1",
+      "display_title": "02_2-Natours-Project-Setup-and-First-Steps-Part-1",
+      "children": [
+        {
+          "id": "2fb95e6e-bead-447a-ade1-182840206371",
+          "name": "02_01_Project-Overview.mp4",
+          "parent_id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1\\02_01_Project-Overview.mp4",
+          "display_title": "02_01_Project-Overview.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a9742c08-74db-47ac-bb64-431c1a1eb67d",
+          "name": "02_02_Building-the-Header-Part-1.mp4",
+          "parent_id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1\\02_02_Building-the-Header-Part-1.mp4",
+          "display_title": "02_02_Building-the-Header-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "7ab92157-6faa-47dd-b8e9-67373fb26cd1",
+          "name": "02_03_Building-the-Header-Part-2.mp4",
+          "parent_id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1\\02_03_Building-the-Header-Part-2.mp4",
+          "display_title": "02_03_Building-the-Header-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d204fb02-17b5-414e-a7f0-7fc3d86e8fa5",
+          "name": "02_04_Creating-Cool-CSS-Animations.mp4",
+          "parent_id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1\\02_04_Creating-Cool-CSS-Animations.mp4",
+          "display_title": "02_04_Creating-Cool-CSS-Animations.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "66c91fb8-fc6a-4f89-965b-8420feed43ae",
+          "name": "02_05_Building-a-Complex-Animated-Button-Part-1.mp4",
+          "parent_id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1\\02_05_Building-a-Complex-Animated-Button-Part-1.mp4",
+          "display_title": "02_05_Building-a-Complex-Animated-Button-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a7521a85-e955-4fd6-8870-19cd685ff2c2",
+          "name": "02_06_Building-a-Complex-Animated-Button-Part-2.mp4",
+          "parent_id": "4c539fbd-c501-43a0-844a-d125e1e86749",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\02_2-Natours-Project-Setup-and-First-Steps-Part-1\\02_06_Building-a-Complex-Animated-Button-Part-2.mp4",
+          "display_title": "02_06_Building-a-Complex-Animated-Button-Part-2.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+      "name": "03_3-How-CSS-Works-A-Look-Behind-the-Scenes",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes",
+      "display_title": "03_3-How-CSS-Works-A-Look-Behind-the-Scenes",
+      "children": [
+        {
+          "id": "90b77c74-39be-483a-ae7c-9406eebf54e9",
+          "name": "03_01_Section-Intro.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_01_Section-Intro.mp4",
+          "display_title": "03_01_Section-Intro.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "3981384e-de8b-4af7-9eb5-c83f651bb300",
+          "name": "03_02_Three-Pillars-of-Writing-Good-HTML-and-CSS.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_02_Three-Pillars-of-Writing-Good-HTML-and-CSS.mp4",
+          "display_title": "03_02_Three-Pillars-of-Writing-Good-HTML-and-CSS.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "46df8971-c99d-49fb-9512-1ac76de90f13",
+          "name": "03_03_How-CSS-Works-Behind-the-Scenes-An-Overview.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_03_How-CSS-Works-Behind-the-Scenes-An-Overview.mp4",
+          "display_title": "03_03_How-CSS-Works-Behind-the-Scenes-An-Overview.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "4ecfa44f-5588-4570-9bb7-b7e2ec2aa42d",
+          "name": "03_04_How-CSS-is-Parsed-Part-1-The-Cascade-and-Specificity.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_04_How-CSS-is-Parsed-Part-1-The-Cascade-and-Specificity.mp4",
+          "display_title": "03_04_How-CSS-is-Parsed-Part-1-The-Cascade-and-Specificity.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "15de0dff-9798-40f5-a824-3763fb814b4a",
+          "name": "03_05_Specificity-in-Practice.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_05_Specificity-in-Practice.mp4",
+          "display_title": "03_05_Specificity-in-Practice.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "85ad4f21-835f-49f8-a812-31c34edb84dd",
+          "name": "03_06_How-CSS-is-Parsed-Part-2-Value-Processing.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_06_How-CSS-is-Parsed-Part-2-Value-Processing.mp4",
+          "display_title": "03_06_How-CSS-is-Parsed-Part-2-Value-Processing.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "57b3c33f-60d9-4041-9dc0-44fc94feea22",
+          "name": "03_07_How-CSS-is-Parsed-Part-3-Inheritance.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_07_How-CSS-is-Parsed-Part-3-Inheritance.mp4",
+          "display_title": "03_07_How-CSS-is-Parsed-Part-3-Inheritance.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "97bfac1e-37eb-496a-8cf3-416e2ca8d6a0",
+          "name": "03_08_Converting-px-to-rem-An-Effective-Workflow.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_08_Converting-px-to-rem-An-Effective-Workflow.mp4",
+          "display_title": "03_08_Converting-px-to-rem-An-Effective-Workflow.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "cec51c80-e976-408e-995d-0f6034d63046",
+          "name": "03_09_How-CSS-Renders-a-Website-The-Visual-Formatting-Model.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_09_How-CSS-Renders-a-Website-The-Visual-Formatting-Model.mp4",
+          "display_title": "03_09_How-CSS-Renders-a-Website-The-Visual-Formatting-Model.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "5e54e951-bea2-46f4-ac06-dcefe638dd29",
+          "name": "03_10_CSS-Architecture-Components-and-BEM.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_10_CSS-Architecture-Components-and-BEM.mp4",
+          "display_title": "03_10_CSS-Architecture-Components-and-BEM.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "ac4bb43d-0f51-4b86-aeab-cf54dce7f1a1",
+          "name": "03_11_Implementing-BEM-in-the-Natours-Project.mp4",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_11_Implementing-BEM-in-the-Natours-Project.mp4",
+          "display_title": "03_11_Implementing-BEM-in-the-Natours-Project.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "03acb159-9f48-4143-be9d-3d2bd26765ed",
+          "name": "03_12_txt.txt",
+          "parent_id": "5840e200-4227-43da-9a29-b68b47edf9a5",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\03_3-How-CSS-Works-A-Look-Behind-the-Scenes\\03_12_txt.txt",
+          "display_title": "03_12_txt.txt",
+          "extension": ".txt"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+      "name": "04_4-Introduction-to-Sass-and-NPM",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM",
+      "display_title": "04_4-Introduction-to-Sass-and-NPM",
+      "children": [
+        {
+          "id": "5a53cac3-74f2-4dd5-b7e6-c42d4981d6b8",
+          "name": "04_01_Section-Intro.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_01_Section-Intro.mp4",
+          "display_title": "04_01_Section-Intro.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "e63276a2-3b01-4009-9436-538e04bce22a",
+          "name": "04_02_What-is-Sass.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_02_What-is-Sass.mp4",
+          "display_title": "04_02_What-is-Sass.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "61283d8b-6ef0-4496-bd44-f40dd1f03335",
+          "name": "04_03_First-Steps-with-Sass-Variables-and-Nesting.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_03_First-Steps-with-Sass-Variables-and-Nesting.mp4",
+          "display_title": "04_03_First-Steps-with-Sass-Variables-and-Nesting.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "bedef8c7-d7a0-424a-8b94-90e788c76cf7",
+          "name": "04_04_First-Steps-with-Sass-Mixins-Extends-and-Functions.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_04_First-Steps-with-Sass-Mixins-Extends-and-Functions.mp4",
+          "display_title": "04_04_First-Steps-with-Sass-Mixins-Extends-and-Functions.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "f306e0bf-ad65-4180-9e46-b6bcd432fcd3",
+          "name": "04_05_A-Brief-Introduction-to-the-Command-Line.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_05_A-Brief-Introduction-to-the-Command-Line.mp4",
+          "display_title": "04_05_A-Brief-Introduction-to-the-Command-Line.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "44e03f4d-4b07-42f5-be10-c9830399c2c9",
+          "name": "04_06_NPM-Packages-Lets-Install-Sass-Locally.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_06_NPM-Packages-Lets-Install-Sass-Locally.mp4",
+          "display_title": "04_06_NPM-Packages-Lets-Install-Sass-Locally.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "93328eb8-4370-4616-a9ea-6ec091734872",
+          "name": "04_07_NPM-Scripts-Lets-Write-and-Compile-Sass-Locally.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_07_NPM-Scripts-Lets-Write-and-Compile-Sass-Locally.mp4",
+          "display_title": "04_07_NPM-Scripts-Lets-Write-and-Compile-Sass-Locally.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "16c7b5f9-f3d2-43a2-b258-22d325c1f8ad",
+          "name": "04_08_The-Easiest-Way-of-Automatically-Reloading-a-Page-on-File-Changes.mp4",
+          "parent_id": "059bfa11-5339-407f-8dbf-1b01c83de8e3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\04_4-Introduction-to-Sass-and-NPM\\04_08_The-Easiest-Way-of-Automatically-Reloading-a-Page-on-File-Changes.mp4",
+          "display_title": "04_08_The-Easiest-Way-of-Automatically-Reloading-a-Page-on-File-Changes.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+      "name": "05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2",
+      "display_title": "05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2",
+      "children": [
+        {
+          "id": "15e46e82-8286-4f3f-bb0b-f31e08fed159",
+          "name": "05_01_Section-Intro.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_01_Section-Intro.mp4",
+          "display_title": "05_01_Section-Intro.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "f457afd1-ef89-4027-ad21-114798f364fc",
+          "name": "05_02_Converting-Our-CSS-Code-to-Sass-Variables-and-Nesting.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_02_Converting-Our-CSS-Code-to-Sass-Variables-and-Nesting.mp4",
+          "display_title": "05_02_Converting-Our-CSS-Code-to-Sass-Variables-and-Nesting.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d3ac2613-34a1-4bb4-8ede-e52712ef5c79",
+          "name": "05_03_Implementing-the-71-CSS-Architecture-with-Sass.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_03_Implementing-the-71-CSS-Architecture-with-Sass.mp4",
+          "display_title": "05_03_Implementing-the-71-CSS-Architecture-with-Sass.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "e2cdb9ad-1ae8-40a8-aaaf-1d4c76306d04",
+          "name": "05_04_Review-Responsive-Design-Principles-and-Layout-Types.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_04_Review-Responsive-Design-Principles-and-Layout-Types.mp4",
+          "display_title": "05_04_Review-Responsive-Design-Principles-and-Layout-Types.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "36c2142a-e3ef-4eb0-a394-74113b777556",
+          "name": "05_05_Building-a-Custom-Grid-with-Floats.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_05_Building-a-Custom-Grid-with-Floats.mp4",
+          "display_title": "05_05_Building-a-Custom-Grid-with-Floats.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "abd52e8a-deb3-4373-85eb-6759d5331b79",
+          "name": "05_06_Building-the-About-Section-Part-1.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_06_Building-the-About-Section-Part-1.mp4",
+          "display_title": "05_06_Building-the-About-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "4adf31dc-cae0-4b0c-903e-30e2be1c8e7d",
+          "name": "05_07_Building-the-About-Section-Part-2.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_07_Building-the-About-Section-Part-2.mp4",
+          "display_title": "05_07_Building-the-About-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "fdb83e09-0585-4007-84d8-93a3b625ec73",
+          "name": "05_08_Building-the-About-Section-Part-3.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_08_Building-the-About-Section-Part-3.mp4",
+          "display_title": "05_08_Building-the-About-Section-Part-3.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "6bdc30d9-c9c5-43bd-a2b6-c756710081f7",
+          "name": "05_09_Building-the-Features-Section.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_09_Building-the-Features-Section.mp4",
+          "display_title": "05_09_Building-the-Features-Section.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "2362e886-8a3b-46b7-b9f9-cd90743e5ee7",
+          "name": "05_10_Building-the-Tours-Section-Part-1.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_10_Building-the-Tours-Section-Part-1.mp4",
+          "display_title": "05_10_Building-the-Tours-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "7d4aa0d3-49df-42cf-ba25-a41420def163",
+          "name": "05_11_Building-the-Tours-Section-Part-2.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_11_Building-the-Tours-Section-Part-2.mp4",
+          "display_title": "05_11_Building-the-Tours-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "47e76e29-6660-4033-9d95-03386711abc1",
+          "name": "05_12_Building-the-Tours-Section-Part-3.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_12_Building-the-Tours-Section-Part-3.mp4",
+          "display_title": "05_12_Building-the-Tours-Section-Part-3.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "29dfa069-75c4-4c7f-9df6-673c197c12bd",
+          "name": "05_13_Building-the-Stories-Section-Part-1.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_13_Building-the-Stories-Section-Part-1.mp4",
+          "display_title": "05_13_Building-the-Stories-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "075d4a04-beb6-4b36-8c36-8769f91d7f02",
+          "name": "05_14_Building-the-Stories-Section-Part-2.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_14_Building-the-Stories-Section-Part-2.mp4",
+          "display_title": "05_14_Building-the-Stories-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "6f7af541-bacf-49eb-bed9-2b4ec3084f4a",
+          "name": "05_15_Building-the-Stories-Section-Part-3.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_15_Building-the-Stories-Section-Part-3.mp4",
+          "display_title": "05_15_Building-the-Stories-Section-Part-3.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "f2e84f3a-4c0b-41c7-9ff9-8ba2589080a9",
+          "name": "05_16_Building-the-Booking-Section-Part-1.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_16_Building-the-Booking-Section-Part-1.mp4",
+          "display_title": "05_16_Building-the-Booking-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "2753bd75-3ed6-4761-bce2-1e767185e205",
+          "name": "05_17_Building-the-Booking-Section-Part-2.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_17_Building-the-Booking-Section-Part-2.mp4",
+          "display_title": "05_17_Building-the-Booking-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "c2dcf608-3738-4dc2-b5a4-46a5703b7192",
+          "name": "05_18_Building-the-Booking-Section-Part-3.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_18_Building-the-Booking-Section-Part-3.mp4",
+          "display_title": "05_18_Building-the-Booking-Section-Part-3.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "8c3ace2c-7dd3-4ef0-a818-07e4ff6e75c0",
+          "name": "05_19_Building-the-Footer.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_19_Building-the-Footer.mp4",
+          "display_title": "05_19_Building-the-Footer.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "7a535543-48f6-40d6-90b7-7668f844e711",
+          "name": "05_20_Building-the-Navigation-Part-1.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_20_Building-the-Navigation-Part-1.mp4",
+          "display_title": "05_20_Building-the-Navigation-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "9dc3694c-f1d6-46b1-a2b2-b83d5aade98d",
+          "name": "05_21_Building-the-Navigation-Part-2.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_21_Building-the-Navigation-Part-2.mp4",
+          "display_title": "05_21_Building-the-Navigation-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "43f26ce4-ff9a-4e81-ba1a-db26b68332f3",
+          "name": "05_22_Building-the-Navigation-Part-3.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_22_Building-the-Navigation-Part-3.mp4",
+          "display_title": "05_22_Building-the-Navigation-Part-3.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "f4e78880-e106-49cc-9a0c-ce2313659b76",
+          "name": "05_23_Building-a-Pure-CSS-Popup-Part-1.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_23_Building-a-Pure-CSS-Popup-Part-1.mp4",
+          "display_title": "05_23_Building-a-Pure-CSS-Popup-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "3698df55-15a6-4349-8e96-8cc067222437",
+          "name": "05_24_Building-a-Pure-CSS-Popup-Part-2.mp4",
+          "parent_id": "80087038-8b1c-48ee-97d5-df3fe75958a3",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\05_5-Natours-Project-Using-Advanced-CSS-and-Sass-Part-2\\05_24_Building-a-Pure-CSS-Popup-Part-2.mp4",
+          "display_title": "05_24_Building-a-Pure-CSS-Popup-Part-2.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "c927a745-802b-471a-8671-99fb97c1c816",
+      "name": "06_6-Natours-Project-Advanced-Responsive-Design-Part-3",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3",
+      "display_title": "06_6-Natours-Project-Advanced-Responsive-Design-Part-3",
+      "children": [
+        {
+          "id": "8eb23fdb-61fa-47ad-af72-4087717f180d",
+          "name": "06_01_Section-Intro.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_01_Section-Intro.mp4",
+          "display_title": "06_01_Section-Intro.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "47cfc0cf-841f-4df4-bc95-de2322c02a5d",
+          "name": "06_02_Mobile-First-vs-Desktop-First-and-Breakpoints.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_02_Mobile-First-vs-Desktop-First-and-Breakpoints.mp4",
+          "display_title": "06_02_Mobile-First-vs-Desktop-First-and-Breakpoints.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "1821215b-2e27-4e2c-8faf-90adbba0e50c",
+          "name": "06_03_Lets-Use-the-Power-of-Sass-Mixins-to-Write-Media-Queries.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_03_Lets-Use-the-Power-of-Sass-Mixins-to-Write-Media-Queries.mp4",
+          "display_title": "06_03_Lets-Use-the-Power-of-Sass-Mixins-to-Write-Media-Queries.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "8358ca26-7d30-4be6-94b5-1d9b63a630af",
+          "name": "06_04_Writing-Media-Queries-Base-Typography-and-Layout.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_04_Writing-Media-Queries-Base-Typography-and-Layout.mp4",
+          "display_title": "06_04_Writing-Media-Queries-Base-Typography-and-Layout.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d9350f59-a2a5-4068-8139-508a2b240c49",
+          "name": "06_05_Writing-Media-Queries-Layout-About-and-Features-Sections.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_05_Writing-Media-Queries-Layout-About-and-Features-Sections.mp4",
+          "display_title": "06_05_Writing-Media-Queries-Layout-About-and-Features-Sections.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d2d8e039-2cc9-4af3-843d-ee9e75343dd8",
+          "name": "06_06_Writing-Media-Queries-Tours-Stories-and-Booking-Sections.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_06_Writing-Media-Queries-Tours-Stories-and-Booking-Sections.mp4",
+          "display_title": "06_06_Writing-Media-Queries-Tours-Stories-and-Booking-Sections.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "851323d8-593e-4223-a734-5827952966aa",
+          "name": "06_07_An-Overview-of-Responsive-Images.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_07_An-Overview-of-Responsive-Images.mp4",
+          "display_title": "06_07_An-Overview-of-Responsive-Images.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "284f1a92-3f2d-4296-b6bb-8bfdeb8ea18b",
+          "name": "06_08_Responsive-Images-in-HTML-Art-Direction-and-Density-Switching.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_08_Responsive-Images-in-HTML-Art-Direction-and-Density-Switching.mp4",
+          "display_title": "06_08_Responsive-Images-in-HTML-Art-Direction-and-Density-Switching.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "44ad0501-4137-46ee-8dfe-81809ef68de9",
+          "name": "06_09_Responsive-Images-in-HTML-Density-and-Resolution-Switching.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_09_Responsive-Images-in-HTML-Density-and-Resolution-Switching.mp4",
+          "display_title": "06_09_Responsive-Images-in-HTML-Density-and-Resolution-Switching.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "337c17ef-72f8-4928-9d32-acfe246b8211",
+          "name": "06_10_Responsive-Images-in-CSS.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_10_Responsive-Images-in-CSS.mp4",
+          "display_title": "06_10_Responsive-Images-in-CSS.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "52180fe8-b0ee-460d-927f-1742190d45ab",
+          "name": "06_11_Testing-for-Browser-Support-with-supports.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_11_Testing-for-Browser-Support-with-supports.mp4",
+          "display_title": "06_11_Testing-for-Browser-Support-with-supports.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "3a5bcd56-3e56-4c24-8af5-07fa82ac2c45",
+          "name": "06_12_Setting-up-a-Simple-Build-Process-with-NPM-Scripts.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_12_Setting-up-a-Simple-Build-Process-with-NPM-Scripts.mp4",
+          "display_title": "06_12_Setting-up-a-Simple-Build-Process-with-NPM-Scripts.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a14cfbb8-a706-4e19-b901-35422891213d",
+          "name": "06_13_Wrapping-up-the-Natours-Project-Final-Considerations.mp4",
+          "parent_id": "c927a745-802b-471a-8671-99fb97c1c816",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\06_6-Natours-Project-Advanced-Responsive-Design-Part-3\\06_13_Wrapping-up-the-Natours-Project-Final-Considerations.mp4",
+          "display_title": "06_13_Wrapping-up-the-Natours-Project-Final-Considerations.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+      "name": "07_7-Trillo-Project-Master-Flexbox",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox",
+      "display_title": "07_7-Trillo-Project-Master-Flexbox",
+      "children": [
+        {
+          "id": "63675668-796f-444a-b70f-c96d54659be7",
+          "name": "07_01_Section-Intro.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_01_Section-Intro.mp4",
+          "display_title": "07_01_Section-Intro.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "81ed8941-2d9d-45c5-8be4-551c625a55cf",
+          "name": "07_02_Why-Flexbox-An-Overview-of-the-Philosophy-Behind-Flexbox.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_02_Why-Flexbox-An-Overview-of-the-Philosophy-Behind-Flexbox.mp4",
+          "display_title": "07_02_Why-Flexbox-An-Overview-of-the-Philosophy-Behind-Flexbox.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "43a029ff-7a23-4084-a41b-73b1c4b9ac5a",
+          "name": "07_03_A-Basic-Intro-to-Flexbox-The-Flex-Container.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_03_A-Basic-Intro-to-Flexbox-The-Flex-Container.mp4",
+          "display_title": "07_03_A-Basic-Intro-to-Flexbox-The-Flex-Container.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "f22cb2a3-8815-407a-b63e-c1767ad5c173",
+          "name": "07_04_A-Basic-Intro-to-Flexbox-Flex-Items.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_04_A-Basic-Intro-to-Flexbox-Flex-Items.mp4",
+          "display_title": "07_04_A-Basic-Intro-to-Flexbox-Flex-Items.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "49e4a7f8-b047-4c4c-bc03-11757fc0be7c",
+          "name": "07_05_A-Basic-Intro-to-Flexbox-Flex-Items.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_05_A-Basic-Intro-to-Flexbox-Flex-Items.mp4",
+          "display_title": "07_05_A-Basic-Intro-to-Flexbox-Flex-Items.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "3e656f5f-73e6-44b5-b6b2-e1cbf6790bf7",
+          "name": "07_06_Project-Overview.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_06_Project-Overview.mp4",
+          "display_title": "07_06_Project-Overview.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "579cd91f-8754-4c68-b011-344bc88243bc",
+          "name": "07_07_Defining-Project-Settings-and-Custom-Properties.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_07_Defining-Project-Settings-and-Custom-Properties.mp4",
+          "display_title": "07_07_Defining-Project-Settings-and-Custom-Properties.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a202e0ef-79de-43e2-a257-89359cf1677e",
+          "name": "07_08_Building-the-Overall-Layout.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_08_Building-the-Overall-Layout.mp4",
+          "display_title": "07_08_Building-the-Overall-Layout.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "af3cb5d3-5bf6-4fd8-85c5-14d428165323",
+          "name": "07_09_Building-the-Header-Part-1.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_09_Building-the-Header-Part-1.mp4",
+          "display_title": "07_09_Building-the-Header-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "fdef07ce-d0c8-4b4b-9f31-e5e3aa582eca",
+          "name": "07_10_Building-the-Header-Part-2.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_10_Building-the-Header-Part-2.mp4",
+          "display_title": "07_10_Building-the-Header-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "b1c37730-453d-42cf-aba0-32c3e055170c",
+          "name": "07_11_Building-the-Header-Part-3.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_11_Building-the-Header-Part-3.mp4",
+          "display_title": "07_11_Building-the-Header-Part-3.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "731fca57-50fe-4718-aca9-a3d02ec75281",
+          "name": "07_12_Building-the-Navigation-Part-1.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_12_Building-the-Navigation-Part-1.mp4",
+          "display_title": "07_12_Building-the-Navigation-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d33d5ef4-27ff-4e39-a2a2-2445fe8c3b3a",
+          "name": "07_13_Building-the-Navigation-Part-2.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_13_Building-the-Navigation-Part-2.mp4",
+          "display_title": "07_13_Building-the-Navigation-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a78bb100-d529-4c2c-bf34-2c839cae8e1c",
+          "name": "07_14_Building-the-Hotel-Overview-Part-1.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_14_Building-the-Hotel-Overview-Part-1.mp4",
+          "display_title": "07_14_Building-the-Hotel-Overview-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "729dd567-54f6-4853-846f-09a60692279a",
+          "name": "07_15_Building-the-Hotel-Overview-Part-2.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_15_Building-the-Hotel-Overview-Part-2.mp4",
+          "display_title": "07_15_Building-the-Hotel-Overview-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d658ef1b-0148-4f2f-98ee-951be9900fb2",
+          "name": "07_16_Building-the-Description-Section-Part-1.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_16_Building-the-Description-Section-Part-1.mp4",
+          "display_title": "07_16_Building-the-Description-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "680617ea-36d8-4a0e-92fd-9c12fff6b411",
+          "name": "07_17_Building-the-Description-Section-Part-2.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_17_Building-the-Description-Section-Part-2.mp4",
+          "display_title": "07_17_Building-the-Description-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "9eebdf46-f927-4a95-b7d8-1da6d9f13767",
+          "name": "07_18_Building-the-User-Reviews-Section.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_18_Building-the-User-Reviews-Section.mp4",
+          "display_title": "07_18_Building-the-User-Reviews-Section.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "ee5b1ffd-e2fc-4e1f-a725-b682d8f825ac",
+          "name": "07_19_Building-the-CTA-Section.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_19_Building-the-CTA-Section.mp4",
+          "display_title": "07_19_Building-the-CTA-Section.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "cd7664dc-4e07-4a62-950e-0d4e05ae0146",
+          "name": "07_20_Writing-Media-Queries-Part-1.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_20_Writing-Media-Queries-Part-1.mp4",
+          "display_title": "07_20_Writing-Media-Queries-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "1040c14c-ef94-4efc-be7f-3d505e94e6a9",
+          "name": "07_21_Writing-Media-Queries-Part-2.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_21_Writing-Media-Queries-Part-2.mp4",
+          "display_title": "07_21_Writing-Media-Queries-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "098d88fe-5b7b-475a-9029-3cbaadbd516c",
+          "name": "07_22_Wrapping-up-the-Trillo-Project-Final-Considerations.mp4",
+          "parent_id": "f26d151b-8551-4e64-b731-9cc04de4daf0",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\07_7-Trillo-Project-Master-Flexbox\\07_22_Wrapping-up-the-Trillo-Project-Final-Considerations.mp4",
+          "display_title": "07_22_Wrapping-up-the-Trillo-Project-Final-Considerations.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+      "name": "08_8-A-Quick-Introduction-to-CSS-Grid-Layouts",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts",
+      "display_title": "08_8-A-Quick-Introduction-to-CSS-Grid-Layouts",
+      "children": [
+        {
+          "id": "b2628b04-fdbc-4549-b843-1a18388e6efd",
+          "name": "08_01_Section-Intro.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_01_Section-Intro.mp4",
+          "display_title": "08_01_Section-Intro.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "04ac6ee3-62f6-49d0-b3a4-1fbb9910aec9",
+          "name": "08_02_Why-CSS-Grid-A-Whole-New-Mindset.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_02_Why-CSS-Grid-A-Whole-New-Mindset.mp4",
+          "display_title": "08_02_Why-CSS-Grid-A-Whole-New-Mindset.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "31e02748-c022-48a9-a572-87d49e312ea1",
+          "name": "08_03_Quick-Setup-for-This-Section.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_03_Quick-Setup-for-This-Section.mp4",
+          "display_title": "08_03_Quick-Setup-for-This-Section.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d2a572ee-b91e-414c-8b7a-2fbb8cbd6d87",
+          "name": "08_04_Creating-Our-First-Grid.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_04_Creating-Our-First-Grid.mp4",
+          "display_title": "08_04_Creating-Our-First-Grid.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "16ba8d56-5648-48ce-be05-0ec355b2f37e",
+          "name": "08_05_Getting-Familiar-with-the-fr-Unit.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_05_Getting-Familiar-with-the-fr-Unit.mp4",
+          "display_title": "08_05_Getting-Familiar-with-the-fr-Unit.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "f7431f56-1319-4a2b-9041-78295191068c",
+          "name": "08_06_Positioning-Grid-Items.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_06_Positioning-Grid-Items.mp4",
+          "display_title": "08_06_Positioning-Grid-Items.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "3a78a3ee-a811-4245-abef-1577c4ac897c",
+          "name": "08_07_Spanning-Grid-Items.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_07_Spanning-Grid-Items.mp4",
+          "display_title": "08_07_Spanning-Grid-Items.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "06b481a7-7b54-4803-9bfc-935f0280ea14",
+          "name": "08_08_Grid-Challenge.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_08_Grid-Challenge.mp4",
+          "display_title": "08_08_Grid-Challenge.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "2be0e5d7-7ae4-4eb9-9726-d8a322481fae",
+          "name": "08_09_Grid-Challenge-A-Basic-Solution.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_09_Grid-Challenge-A-Basic-Solution.mp4",
+          "display_title": "08_09_Grid-Challenge-A-Basic-Solution.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "d497d73a-87df-4364-9671-dce6fe3c34e0",
+          "name": "08_10_Naming-Grid-Lines.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_10_Naming-Grid-Lines.mp4",
+          "display_title": "08_10_Naming-Grid-Lines.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "6c1a5792-f7a9-41c7-b9b9-5f86dc396579",
+          "name": "08_11_Naming-Grid-Areas.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_11_Naming-Grid-Areas.mp4",
+          "display_title": "08_11_Naming-Grid-Areas.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "4d2b7818-49a0-4786-978e-3251c03a3247",
+          "name": "08_12_Implicit-Grids-vs-Explicit-Grids.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_12_Implicit-Grids-vs-Explicit-Grids.mp4",
+          "display_title": "08_12_Implicit-Grids-vs-Explicit-Grids.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "21d9019f-2869-47e5-a0de-cd125bfa8c9d",
+          "name": "08_13_Aligning-Grid-Items.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_13_Aligning-Grid-Items.mp4",
+          "display_title": "08_13_Aligning-Grid-Items.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "1c26bcc8-c283-48c6-8727-715e775f4725",
+          "name": "08_14_Aligning-Tracks.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_14_Aligning-Tracks.mp4",
+          "display_title": "08_14_Aligning-Tracks.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "e480165f-83a8-42df-8a77-f16bc8082316",
+          "name": "08_15_Using-min-content-max-content-and-the-minmax-function.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_15_Using-min-content-max-content-and-the-minmax-function.mp4",
+          "display_title": "08_15_Using-min-content-max-content-and-the-minmax-function.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "c7c88e85-eede-46b4-95d1-d33c9853e7a2",
+          "name": "08_16_Responsive-Layouts-with-autofit-and-autofill.mp4",
+          "parent_id": "cbab3800-40e0-4631-814c-951e9d33c92f",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\08_8-A-Quick-Introduction-to-CSS-Grid-Layouts\\08_16_Responsive-Layouts-with-autofit-and-autofill.mp4",
+          "display_title": "08_16_Responsive-Layouts-with-autofit-and-autofill.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+      "name": "09_9-Nexter-Project-Master-CSS-Grid-Layouts",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts",
+      "display_title": "09_9-Nexter-Project-Master-CSS-Grid-Layouts",
+      "children": [
+        {
+          "id": "d6b2ddc2-8100-4572-93b0-2f5c1c6314c1",
+          "name": "09_01_Download-starter-project-from-Github.txt",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_01_Download-starter-project-from-Github.txt",
+          "display_title": "09_01_Download-starter-project-from-Github.txt",
+          "extension": ".txt"
+        },
+        {
+          "id": "912e2002-6762-4fd4-a0e9-4c5c7f72e9ae",
+          "name": "09_02_Project-Overview-and-Setup.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_02_Project-Overview-and-Setup.mp4",
+          "display_title": "09_02_Project-Overview-and-Setup.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "19007348-3a85-4046-8502-98d52d7aad44",
+          "name": "09_03_Building-the-Overall-Layout-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_03_Building-the-Overall-Layout-Part-1.mp4",
+          "display_title": "09_03_Building-the-Overall-Layout-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "76bbfb93-2b00-4f8f-a49a-4ed9442672e0",
+          "name": "09_04_Building-the-Overall-Layout-Part-2.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_04_Building-the-Overall-Layout-Part-2.mp4",
+          "display_title": "09_04_Building-the-Overall-Layout-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "597b3313-e751-4e0e-855a-30de10153dda",
+          "name": "09_05_Building-the-Features-Section-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_05_Building-the-Features-Section-Part-1.mp4",
+          "display_title": "09_05_Building-the-Features-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "7f714f08-62f6-4f78-98a0-9b9a10bfe7ea",
+          "name": "09_06_Building-the-Story-Section-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_06_Building-the-Story-Section-Part-1.mp4",
+          "display_title": "09_06_Building-the-Story-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a80544e7-4000-44cf-b984-b831a89e3205",
+          "name": "09_07_Building-the-Story-Section-Part-2.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_07_Building-the-Story-Section-Part-2.mp4",
+          "display_title": "09_07_Building-the-Story-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "50a2d68a-3dc1-4399-80c2-0d14778125d7",
+          "name": "09_08_Building-the-Homes-Section-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_08_Building-the-Homes-Section-Part-1.mp4",
+          "display_title": "09_08_Building-the-Homes-Section-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "e7a6e604-3944-4f79-8501-d071f34d6e21",
+          "name": "09_09_Building-the-Homes-Section-Part-2.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_09_Building-the-Homes-Section-Part-2.mp4",
+          "display_title": "09_09_Building-the-Homes-Section-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "745e75ef-22da-430a-9daa-e467fee188d7",
+          "name": "09_10_Building-the-Gallery-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_10_Building-the-Gallery-Part-1.mp4",
+          "display_title": "09_10_Building-the-Gallery-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "a7be8a88-b9ba-4b07-bc49-8bdc517b74f1",
+          "name": "09_11_Building-the-Gallery-Part-2.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_11_Building-the-Gallery-Part-2.mp4",
+          "display_title": "09_11_Building-the-Gallery-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "e0662e81-a5b1-4725-a330-02852698b4c8",
+          "name": "09_12_Building-the-Footer.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_12_Building-the-Footer.mp4",
+          "display_title": "09_12_Building-the-Footer.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "ad922fe3-1bce-4b08-9a6b-056dabcec7d6",
+          "name": "09_13_Building-the-Sidebar.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_13_Building-the-Sidebar.mp4",
+          "display_title": "09_13_Building-the-Sidebar.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "186954f7-88e2-4b7d-a045-5181361b377b",
+          "name": "09_14_Building-the-Header-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_14_Building-the-Header-Part-1.mp4",
+          "display_title": "09_14_Building-the-Header-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "7b089ccb-8e41-4840-89e1-fb2166b496b7",
+          "name": "09_15_Building-the-Header-Part-2.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_15_Building-the-Header-Part-2.mp4",
+          "display_title": "09_15_Building-the-Header-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "3e132210-d5cb-4325-aec1-5345eab5a9d6",
+          "name": "09_16_Building-the-Realtors-Section.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_16_Building-the-Realtors-Section.mp4",
+          "display_title": "09_16_Building-the-Realtors-Section.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "55b8e622-4b8e-4692-b9e6-6a36410f71d0",
+          "name": "09_17_Writing-Media-Queries-Part-1.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_17_Writing-Media-Queries-Part-1.mp4",
+          "display_title": "09_17_Writing-Media-Queries-Part-1.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "fe9ff0b3-d0fa-4c13-bf9c-a8932fd70ce3",
+          "name": "09_18_Writing-Media-Queries-Part-2.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_18_Writing-Media-Queries-Part-2.mp4",
+          "display_title": "09_18_Writing-Media-Queries-Part-2.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "8326786d-6c77-4f2f-a621-e97b064f3146",
+          "name": "09_19_Browser-Support-for-CSS-Grid.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_19_Browser-Support-for-CSS-Grid.mp4",
+          "display_title": "09_19_Browser-Support-for-CSS-Grid.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "af0bca1f-193b-4834-840a-cb0aae99b66c",
+          "name": "09_20_Wrapping-up-the-Nexter-Project-Final-Considerations.mp4",
+          "parent_id": "75514a24-ae1f-42bb-92c3-987853b9e152",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\09_9-Nexter-Project-Master-CSS-Grid-Layouts\\09_20_Wrapping-up-the-Nexter-Project-Final-Considerations.mp4",
+          "display_title": "09_20_Wrapping-up-the-Nexter-Project-Final-Considerations.mp4",
+          "extension": ".mp4"
+        }
+      ],
+      "has_children_loaded": true
+    },
+    {
+      "id": "9590a69b-f703-4151-b68c-d00b99851066",
+      "name": "10_10-Thats-It-Everyone",
+      "parent_id": "5bfca380-d33d-4503-9ea3-7aff598a8012",
+      "type": "folder",
+      "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\10_10-Thats-It-Everyone",
+      "display_title": "10_10-Thats-It-Everyone",
+      "children": [
+        {
+          "id": "936993ca-e381-425c-8fa4-b70fd8c0a71e",
+          "name": "10_01_See-You-Next-Time-CSS-Master.mp4",
+          "parent_id": "9590a69b-f703-4151-b68c-d00b99851066",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\10_10-Thats-It-Everyone\\10_01_See-You-Next-Time-CSS-Master.mp4",
+          "display_title": "10_01_See-You-Next-Time-CSS-Master.mp4",
+          "extension": ".mp4"
+        },
+        {
+          "id": "df1f2ff3-348c-4cfc-9c4d-3410226e9c49",
+          "name": "10_02_My-Other-Courses-Updates.html",
+          "parent_id": "9590a69b-f703-4151-b68c-d00b99851066",
+          "type": "lesson",
+          "original_path": "D:/shams arab/rclone-v1.73.0-windows-amd64/rclone-v1.73.0-windows-amd64/Upload_Station/Udemy - Advanced CSS and Sass Flexbox Grid Animations and More\\10_10-Thats-It-Everyone\\10_02_My-Other-Courses-Updates.html",
+          "display_title": "10_02_My-Other-Courses-Updates.html",
+          "extension": ".html"
+        }
+      ],
+      "has_children_loaded": true
+    }
+  ],
+  "has_children_loaded": true
+}
